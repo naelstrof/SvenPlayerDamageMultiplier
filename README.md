@@ -12,7 +12,7 @@ Half-life's pacing relies heavily on monsters taking a certain number of shots t
 
 Damage in Sven-Coop is complex, monsters have damage type resistances, custom health pools, and damage values of weapons were arbitrarily adjusted, additionally there is a multiplayer balancing factor that adjusts how much damage players deal based on their count.
 
-This plugin's damage multiplier was decided based on how many pistol shots it takes to kill a Barnacle, as they don't have any damage resistances or special hitboxes. It takes 3 pistol shots to kill a barnacle in Half-Life on normal difficulty. In Sven Coop, at 3.5x damage, it also takes 3 🥳.
+This plugin's damage multiplier was decided based on how many pistol shots it takes to kill a Barnacle, as they don't have any damage resistances or special hitboxes. It takes 3 pistol shots to kill a barnacle in Half-Life on normal difficulty. In Sven Coop, at 2.8x damage, it also takes 3 🥳.
 
 Player damage is actually specified per map via the `mp_balancing_factorlist` configuration variable, this plugin properly parses it and multiplies each value by 3.5x on map load, keeping map intention the same, with everything just feeling much less tanky.
 

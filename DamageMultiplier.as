@@ -7,7 +7,7 @@ void PluginInit() {
 }
 
 void MapInit() {
-	float multiply_factor = 3.5;
+	float multiply_factor = 2.8;
 	try {
 		string balancing_factor_string = g_EngineFuncs.CVarGetString("mp_pcbalancing_factorlist");
 		array<string> factor_strings = balancing_factor_string.Split(";");
