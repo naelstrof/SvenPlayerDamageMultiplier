@@ -34,7 +34,7 @@ Git clone this repo into your `svencoop_addon/scripts/plugins` folder, then add
     "plugin"
     {
         "name" "DamageMultiplier"
-        "script" "DamageMultiplier/DamageMultiplier"
+        "script" "SvenCoopPlayerDamageMultiplier/DamageMultiplier"
     }
 ```
 
